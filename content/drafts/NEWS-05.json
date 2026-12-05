@@ -29,9 +29,7 @@
     {
       "id": "announcement-core",
       "text": "From now on, the more than 400 million.",
-      "sourceIds": [
-        "sap-official"
-      ],
+      "sourceIds": ["sap-official"],
       "checkedOn": "2026-10-26",
       "availability": {
         "status": "announced",
@@ -49,9 +47,7 @@
     {
       "id": "technical-impact",
       "text": "Because the agents operate within deterministic application workflows.",
-      "sourceIds": [
-        "sap-official"
-      ],
+      "sourceIds": ["sap-official"],
       "checkedOn": "2026-10-26",
       "availability": {
         "status": "announced",
@@ -69,9 +65,7 @@
     {
       "id": "rollout-availability",
       "text": "Since SAP Sapphire, Klein said SAP has created.",
-      "sourceIds": [
-        "sap-official"
-      ],
+      "sourceIds": ["sap-official"],
       "checkedOn": "2026-10-26",
       "availability": {
         "status": "announced",
@@ -121,9 +115,7 @@
       "endSeconds": 21,
       "narration": "First, From now on, the more than 400 million SAP users can talk in their own language to SAP, and Joule Work gets the job done.”&nbsp;",
       "overlay": "1. Core announcement",
-      "claimIds": [
-        "announcement-core"
-      ],
+      "claimIds": ["announcement-core"],
       "visual": {
         "kind": "news-card",
         "label": "Official announcement"
@@ -136,9 +128,7 @@
       "endSeconds": 31,
       "narration": "Second, Because the agents operate within deterministic application workflows, they use the same data, follow the same rules, and leave the same audit trail as the applications themselves.",
       "overlay": "2. Why it matters",
-      "claimIds": [
-        "technical-impact"
-      ],
+      "claimIds": ["technical-impact"],
       "visual": {
         "kind": "news-card",
         "label": "Architecture & impact"
@@ -151,9 +141,7 @@
       "endSeconds": 43,
       "narration": "Third, Since SAP Sapphire, Klein said SAP has created more than 20 Joule Assistants and over 200 Joule Agents, and is aiming for more than 400 agents by year-end.",
       "overlay": "3. When it ships",
-      "claimIds": [
-        "rollout-availability"
-      ],
+      "claimIds": ["rollout-availability"],
       "visual": {
         "kind": "news-card",
         "label": "Rollout & availability"
