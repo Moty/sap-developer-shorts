@@ -489,8 +489,12 @@ try {
     console.log(`Generating verified Short script from: ${targetUrl}...`);
     const result = await createNewsEpisodeFromUrl(targetUrl, { promote });
     console.log(`\nCreated Short Draft: ${result.episode.id} - "${result.episode.title}"`);
-    console.log(`Target Duration:     ${result.episode.targetDurationSeconds} seconds (${result.episode.scenes.length} scenes)`);
-    console.log(`Hook Scene:          "${result.episode.scenes[0]?.narration ?? ""}" (overlay: "${result.episode.scenes[0]?.overlay ?? ""}")`);
+    console.log(
+      `Target Duration:     ${result.episode.targetDurationSeconds} seconds (${result.episode.scenes.length} scenes)`,
+    );
+    console.log(
+      `Hook Scene:          "${result.episode.scenes[0]?.narration ?? ""}" (overlay: "${result.episode.scenes[0]?.overlay ?? ""}")`,
+    );
     console.log(`File:                ${result.path}`);
     if (result.episode.publication?.text) {
       console.log(`\n--- Companion LinkedIn Post Draft ---`);

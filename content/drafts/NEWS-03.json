@@ -29,9 +29,7 @@
     {
       "id": "announcement-core",
       "text": "Joule Work is beginning its customer rollout as.",
-      "sourceIds": [
-        "sap-official"
-      ],
+      "sourceIds": ["sap-official"],
       "checkedOn": "2026-10-26",
       "availability": {
         "status": "announced",
@@ -49,9 +47,7 @@
     {
       "id": "technical-impact",
       "text": "Grounded in business context from SAP Knowledge Graph.",
-      "sourceIds": [
-        "sap-official"
-      ],
+      "sourceIds": ["sap-official"],
       "checkedOn": "2026-10-26",
       "availability": {
         "status": "announced",
@@ -69,9 +65,7 @@
     {
       "id": "rollout-availability",
       "text": "At SAP, Joule Work is already live with.",
-      "sourceIds": [
-        "sap-official"
-      ],
+      "sourceIds": ["sap-official"],
       "checkedOn": "2026-10-26",
       "availability": {
         "status": "announced",
@@ -121,9 +115,7 @@
       "endSeconds": 21,
       "narration": "First, Joule Work is beginning its customer rollout as a new AI user interface that lets employees interact with SAP solutions in their own language and complete work across SAP.",
       "overlay": "1. Core announcement",
-      "claimIds": [
-        "announcement-core"
-      ],
+      "claimIds": ["announcement-core"],
       "visual": {
         "kind": "news-card",
         "label": "Official announcement"
@@ -136,9 +128,7 @@
       "endSeconds": 31,
       "narration": "Second, Grounded in business context from SAP Knowledge Graph, which maps more than 7 million data fields, Joule provides information users can rely on.",
       "overlay": "2. Why it matters",
-      "claimIds": [
-        "technical-impact"
-      ],
+      "claimIds": ["technical-impact"],
       "visual": {
         "kind": "news-card",
         "label": "Architecture & impact"
@@ -151,9 +141,7 @@
       "endSeconds": 43,
       "narration": "Third, At SAP, Joule Work is already live with 110,000 employees, with the company seeing 20% productivity gains across finance, HR and procurement.",
       "overlay": "3. When it ships",
-      "claimIds": [
-        "rollout-availability"
-      ],
+      "claimIds": ["rollout-availability"],
       "visual": {
         "kind": "news-card",
         "label": "Rollout & availability"
